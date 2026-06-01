@@ -1,0 +1,49 @@
+# =====================
+# Python
+# =====================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# virtual environment
+venv/
+env/
+.venv/
+
+# =====================
+# Excel / CSV outputs
+# =====================
+*.xlsx
+*.xls
+*.csv
+
+# exceto ficheiros modelo e exemplo (se quiseres versionar)
+!modelo.xlsx
+!SISMA-PF.csv
+!SISMA-PFI.csv
+
+# =====================
+# Logs
+# =====================
+*.log
+
+# =====================
+# IDEs
+# =====================
+.vscode/
+.idea/
+*.swp
+
+# =====================
+# OS files
+# =====================
+.DS_Store
+Thumbs.db
+
+# =====================
+# Temporary files
+# =====================
+*.tmp
+*.bak
